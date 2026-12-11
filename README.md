@@ -88,7 +88,7 @@ In the **Routes** section, below `/api/animals`, write
 
 Now add two more routes. `GET /api/available-animals` sends only the animals
 that aren't adopted, and `GET /api/adopted-animals` sends only the ones that
-are. Use `filter()`, the same way `visibleAnimals` does in `App.vue`.
+are. Use `filter()`, the same way `visibleAnimals` does in `App.vue`. X
 
 ### TODO 4: Load the animals from your API
 
