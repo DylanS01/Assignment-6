@@ -91,24 +91,24 @@ const animals = [
 // ------------------------------------
 
 app.get("/api/animals", (req, res) => {
-  res.json(animals);
+  res.json(animals); // send animals back for the animals path
 });
 
 app.get("/api/animals/:id", (req, res) => {
   const id = Number(req.params.id);
-  const animal = animals.find((animal) => animal.id === id);
+  const animal = animals.find((animal) => animal.id === id); // Find where the sent id is equal to the animal as a result
   	if (animal){
-		res.json(animal);
+		res.json(animal); // Send the response of the animal matching the id back!
 	}
 	else
 	{
-		res.status(404).json({ error: "Animal not found" });
+		res.status(404).json({ error: "Animal not found" }); // if we can't find the animal.. error.
 	}
 });
 
 app.get("/api/available-animals", (req, res) => {
-  const available = animals.filter((animal) => !animal.adopted);
-  res.json(available);
+  const available = animals.filter((animal) => !animal.adopted); // we've seen what filter does before, I filtered on the adopted property
+  res.json(available); // send back the available animal array
 });
 
 app.get("/api/adopted-animals", (req, res) => {
@@ -127,7 +127,7 @@ app.get("/api/adopted-animals", (req, res) => {
 // ------------------------------------
 
 app.listen(port, () => {
-  console.log(`Server running at http://localhost:${port}`);
+  console.log(`Server running at http://localhost:${port}`); // Let us know the server is up
 });
 
 // TODO 1: Start listening on the port.
