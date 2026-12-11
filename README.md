@@ -67,7 +67,7 @@ Complete the five TODOs in order.
 
 ### TODO 2: Write a route to retrieve a single animal
 
-In `/api/animals/:id`, the `:id` is a **route parameter**: it matches whatever
+In ``, the `:id` is a **route parameter**: it matches whatever
 comes after `/api/animals/`, and Express puts it in `req.params.id`. For
 `/api/animals/3`, `req.params.id` is `"3"` (a string, so it has to be
 converted with `Number()` before comparing).

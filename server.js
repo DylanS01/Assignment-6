@@ -91,12 +91,40 @@ const animals = [
 // ------------------------------------
 
 app.get("/api/animals", (req, res) => {
-	const animal = animals.find((a) => a.id === Number(req.params.id));
-	if (animal){
+  res.json(animals);
+});
+
+app.get("/api/animals/:id", (req, res) => {
+  const id = Number(req.params.id);
+  const animal = animals.find((animal) => animal.id === id);
+  	if (animal){
 		res.json(animal);
 	}
-	else{
+	else
+	{
 		res.status(404).json({ error: "Animal not found" });
+	}
+});
+
+app.get("/api/available-animals", (req, res) => {
+	let animalsCopy = animals.value.slice();
+	availAnimals = animalsCopy.filter((a) => !a.adopted);
+	if (availAnimals){
+		res.json(availAnimals);
+	}
+	else{
+		res.status(404).json({ error: "Available animals not found" });
+	}
+});
+
+app.get("/api/adopted-animals", (req, res) => {
+	let animalsCopy = animals.value.slice();
+	adoptedAnimals = animalsCopy.filter((a) => a.adopted);
+	if (adoptedAnimals){
+		res.json(adoptedAnimals);
+	}
+	else{
+		res.status(404).json({ error: "Available animals not found" });
 	}
 });
 
@@ -110,6 +138,8 @@ app.get("/api/animals", (req, res) => {
 // Start the Server
 // ------------------------------------
 
-app.listen()
+app.listen(port, () => {
+  console.log(`Server running at http://localhost:${port}`);
+});
 
 // TODO 1: Start listening on the port.
