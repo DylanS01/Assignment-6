@@ -107,25 +107,13 @@ app.get("/api/animals/:id", (req, res) => {
 });
 
 app.get("/api/available-animals", (req, res) => {
-	let animalsCopy = animals.value.slice();
-	availAnimals = animalsCopy.filter((a) => !a.adopted);
-	if (availAnimals){
-		res.json(availAnimals);
-	}
-	else{
-		res.status(404).json({ error: "Available animals not found" });
-	}
+  const available = animals.filter((animal) => !animal.adopted);
+  res.json(available);
 });
 
 app.get("/api/adopted-animals", (req, res) => {
-	let animalsCopy = animals.value.slice();
-	adoptedAnimals = animalsCopy.filter((a) => a.adopted);
-	if (adoptedAnimals){
-		res.json(adoptedAnimals);
-	}
-	else{
-		res.status(404).json({ error: "Available animals not found" });
-	}
+  const adopted = animals.filter((animal) => animal.adopted);
+  res.json(adopted);
 });
 
 // TODO 1: GET /api/animals sends every animal.

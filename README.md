@@ -82,7 +82,7 @@ In the **Routes** section, below `/api/animals`, write
    ```
 
 2. If you found one, send it with `res.json()`. Otherwise, send a 404:
-   `res.status(404).json({ error: "Animal not found" })`.
+   `res.status(404).json({ error: "Animal not found" })`. X
 
 ### TODO 3: Add the /available-animals and /adopted-animals routes
 
