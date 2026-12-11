@@ -4,6 +4,10 @@
  */
 
 // TODO 1: Import Express, create the app, and choose the port.
+import express from "express";
+
+const app = express();
+const port = 3000;
 
 // ------------------------------------
 // Animal Data
@@ -86,6 +90,16 @@ const animals = [
 // Routes
 // ------------------------------------
 
+app.get("/api/animals", (req, res) => {
+	const animal = animals.find((a) => a.id === Number(req.params.id));
+	if (animal){
+		res.json(animal);
+	}
+	else{
+		res.status(404).json({ error: "Animal not found" });
+	}
+});
+
 // TODO 1: GET /api/animals sends every animal.
 
 // TODO 2: GET /api/animals/:id sends one animal, or a 404.
@@ -95,5 +109,7 @@ const animals = [
 // ------------------------------------
 // Start the Server
 // ------------------------------------
+
+app.listen()
 
 // TODO 1: Start listening on the port.
