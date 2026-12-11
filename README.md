@@ -1,3 +1,15 @@
+# Reflections
+# Hi, this is Dylan. I'm writing this.
+# Question 1.
+# The point of separating the app into a client and server component is because physically, these pieces of
+# code will always be stored separately on the client and server machines for SAFETY reasons
+# A client or user should never have ACCESS to server code because they could change anything
+# or find vulnerabilities in the system. 
+
+1. What is the point of separating the app into a client and server component (Vue and Express)? Isn't it simpler to just keep everything in a single place?
+2. How do you think you will use the client/server combination in your final project? Which part will live on the client, and which on the server?
+3. Do you prefer working with Vue or vanilla (basic) JS, and why?
+
 # Assignment 6: Adding the Server
 
 In Assignment 5 the Vue app loaded a static animals.json file. Now you'll write an Express server, server.js, that owns the animals and answers requests with JSON, and the Vue app will read everything from it. No database is needed: the server keeps the animals in an array.
@@ -124,7 +136,7 @@ and run `npm run dev` again.
 2. **Delete `public/animals.json`.** The server owns the animals now.
 
 **Adopt** and **Return** still change only the browser's copy of the
-animals; the server doesn't know about them. 
+animals; the server doesn't know about them.  X
 
 ### TODO 5: Write your reflections
 
