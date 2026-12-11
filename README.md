@@ -1,14 +1,30 @@
-# Reflections
-# Hi, this is Dylan. I'm writing this.
+# Reflection
+# Hi, this is Dylan Matthew Shepherd, I am writing this reflection myself.
+#
 # Question 1.
 # The point of separating the app into a client and server component is because physically, these pieces of
 # code will always be stored separately on the client and server machines for SAFETY reasons
 # A client or user should never have ACCESS to server code because they could change anything
-# or find vulnerabilities in the system. 
-
-1. What is the point of separating the app into a client and server component (Vue and Express)? Isn't it simpler to just keep everything in a single place?
-2. How do you think you will use the client/server combination in your final project? Which part will live on the client, and which on the server?
-3. Do you prefer working with Vue or vanilla (basic) JS, and why?
+# or find vulnerabilities in the system.
+# Also, it's not better to have everything in one place because that can become cluttered and hard to understand
+# The best kind of systems are modular and allow for parts to be sectioned off or made into templates.
+# Having emits and props allows for communication between components without anything hard-coded that could break.
+#
+# Question 2.
+# I will do my best to use the client/server combo in my final project under my extreme time constraints today.
+# Information that should be running securely away from the client will only be interacted with through
+# emits and the information taken from the client will be scrubbed.
+# For my project specifically, I want user drawing inputs to be sent up to the client and REPLICATED to other users.
+# This however, may be out of my scope because of the time contraints I've put myself under.
+# I will definitely be keeping a database on the server, hopefully I can get SQL working.
+#
+# Question 3.
+# 
+# Vue is definitely an upgrade to vanilla JS.. to code all of the server stuff by hand would be a nightmare.
+# All of the nice features and modularity of Vue has definitely given it my favor. I really love the idea of the client/server
+# model. Making things secure across a network has always been a really interesting thing to me, it's like a battle.
+# I also like having things that are semi-permanent like databases. It's cool to be able to change something in a program
+# and have it be persistent.
 
 # Assignment 6: Adding the Server
 
